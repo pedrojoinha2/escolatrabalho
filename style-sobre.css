@@ -1,0 +1,83 @@
+#sobre {
+  width: 99%;
+  height: 650px;
+  float: center;
+  border: solid black;
+  text-align: center;
+  background: lightblue;
+}
+
+header {
+ 
+  height: 77px;
+  border: solid green;
+  text-align: right;
+  background-image:url('Fronte-teste.png');
+  background-size: 100% 100%;
+  background-position: center center;
+}
+
+#sec1-sobre1 {
+  width: 45%;
+  height: 540px;
+  float: right;
+  border: solid rgb(126,126,182);;
+  margin: 8px;
+  text-align: left;
+  background: rgb(121,121,182);;
+}
+
+#sec2-sobre2 {
+  width: 45%;
+  height: 540px;
+  float: left;
+  border: solid rgb(126,126,182);;
+  margin: 8px;
+  text-align: left;
+  background: rgb(126,126,182);
+}
+
+footer {
+  float: center;
+  height: 43px;
+  border: solid blue;
+  margin-top: 10px;
+  text-align: center;
+  width: 99%;
+  background: blue;
+}
+
+.menu-item a{
+  color: white;
+}
+
+li {
+  display: inline-block;
+  margin: 10px;
+}
+
+.cabe{
+  color: white;
+  text-align: right;
+}
+
+.roda{
+  color: white;
+}
+
+/* Para telas maiores (padrão) */
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex; /* Define o layout como flexível */
+  justify-content: space-around; /* Distribui o espaço entre os itens */
+}
+
+/* Para telas menores */
+@media (max-width: 600px) {
+  .menu ul {
+    flex-direction: column; /* Empilha os itens verticalmente em telas pequenas */
+    align-items: center; /* Centraliza os itens */
+  }
+}

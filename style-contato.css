@@ -1,0 +1,75 @@
+#contato {
+  width: 99%;
+  height: 650px;
+  border: solid black;
+  text-align: center;
+  background: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+header {
+ 
+  height: 77px;
+  border: solid green;
+  text-align: right;
+  background-image:url('Fronte-teste.png');
+  background-size: 100% 100%;
+  background-position: center center;
+}
+
+#sec-contato {
+  width: 85%;
+  height: 540px;
+  margin: 0 auto;
+  border: solid black;
+  text-align: center;
+  background: rgb(171,171,189);
+}
+
+footer {
+  float: right;
+  height: 43px;
+  border: solid blue;
+  margin-top: 10px;
+  text-align: center;
+  width: 99%;
+  background: blue;
+}
+
+.menu-item a{
+  color: white;
+}
+
+li {
+  display: inline-block;
+  margin: 10px;
+}
+
+.cabe{
+  color: white;
+  text-align: right;
+}
+
+.roda{
+  color: white;
+}
+
+/* Para telas maiores (padrão) */
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex; /* Define o layout como flexível */
+  justify-content: space-around; /* Distribui o espaço entre os itens */
+}
+
+/* Para telas menores */
+@media (max-width: 600px) {
+  .menu ul {
+    flex-direction: column; /* Empilha os itens verticalmente em telas pequenas */
+    align-items: center; /* Centraliza os itens */
+  }
+}

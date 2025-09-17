@@ -1,0 +1,135 @@
+body {
+    background:linear-gradient(90deg, rgb(20, 99, 12), rgb(64, 160, 107));
+}
+#principal {
+    width: 73%;
+    height: 650px;
+    float: left;
+    border: solid black;
+    border-radius:10px;
+    text-align: center;
+    background: lightblue;
+}
+
+aside {
+  width: 25%;
+  height: 650px;
+  float: right;
+  border: solid black;
+  border-radius:10px;
+  text-align: center;
+  background: lightblue;
+}
+.logo {
+  width:100px;
+  height: 100px;
+  border: solid green;
+  border-radius: 10px;
+  text-align: right;
+  background-image:url('Fronte-teste.png');
+  background-size: 100% 100%;
+  background-position: center center;
+}
+
+header {
+  height: 77px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#sec1-principal {
+  width: 45%;
+  height: 540px;
+  float: right;
+  border: solid rgb(121,121,240);;
+  margin: 8px;
+  text-align: left;
+  background: rgb(121,121,240);;
+}
+
+#sec2-principal {
+  width: 45%;
+  height: 540px;
+  float: left;
+  border: solid rgb(121,121,240);;
+  margin: 8px;
+  text-align: left;
+  background: rgb(121,121,240);
+}
+
+footer {
+  float: left;
+  height: 200px;
+  border: solid blue;
+  margin-top: 10px;
+  text-align: center;
+  width: 100%;
+  background: blue;
+}
+
+.antproj{
+  color:white;
+}
+
+.antproj a{
+  color:white;
+}
+li {
+  display: inline-block;
+    margin-left: 5vw;
+}
+li > a:hover {
+    border:solid black 3px;
+}
+li > a {
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.6s;
+    font-size: 25px;
+    color:white;
+    border: solid transparent 3px;
+}
+
+.cabe{
+    color: white;
+    text-align: left;
+    position: relative;
+    left:-240px;
+    font-size: 30px;
+    top:0px;
+}
+.roda{
+  color: white;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  margin-inline: 20px;
+  justify-content: right;
+}
+
+/* Para telas menores */
+@media (max-width: 800px) {
+  .menu ul {
+    flex-direction: column; /* Empilha os itens verticalmente em telas pequenas */
+    align-items: center; /* Centraliza os itens */
+  }
+  header {
+    height:100px;
+  }
+  li {
+    margin-top:15px;
+    margin-left: 0px;
+  }
+  li > a {
+    padding:5px 10px;
+    border: solid transparent 3px;
+    border-radius:50px;
+    font-size: 20px;
+  }
+  li > a:hover {
+    border:solid black 3px;
+}
+}
